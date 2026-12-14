@@ -1,13 +1,13 @@
 # Python tutorials for using the PROMICE Sentinel-1 ice velocity dataset
 
-[![](<https://img.shields.io/badge/Dataverse DOI-10.22008/FK2/WAH3CZ-blue>)](https://doi.org/10.22008/FK2/WAH3CZ)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/GEUS-Glaciology-and-Climate/Sentinel-1_Greenland_Ice_Velocity/HEAD)[![](<https://img.shields.io/badge/Dataverse DOI-10.22008/FK2/WAH3CZ-blue>)](https://doi.org/10.22008/FK2/WAH3CZ)
 
 Jupyter Notebook tutorials can be found here to provide an introduction to fetching and handling the 
 PROMICE Sentinel-1 ice velocity (PROMICE IV) dataset.
 
 ## Getting started
 
-To ensure that you have a Python environment configured, we have provided a conda environment file that 
+To run the Jupyter Notebook tutorials locally, please ensure that you have a Python environment configured correctly. We have provided a conda environment file that 
 contains all of the dependencies needed to run the tutorials. A conda environment can be created from this 
 file like so:
 
@@ -18,8 +18,10 @@ conda env create -f environment.yml
 And then activated: 
 
 ```bash
-conda activate promice-iv
+conda activate promice-iv-tutorials
 ```
+
+A [Binder](https://mybinder.readthedocs.io/en/latest/introduction.html) interactive computer environment is also available to run the tutorials online. Just click the Binder badge at the top of this readme (or [click here](https://mybinder.org/v2/gh/GEUS-Glaciology-and-Climate/Sentinel-1_Greenland_Ice_Velocity/HEAD)) and navigate to a tutorial in order to get started.
 
 ## Tutorial contents
 Each tutorial contains several essential routines when fetching and handling the PROMICE IV dataset. 

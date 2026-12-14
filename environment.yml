@@ -1,20 +1,17 @@
-name: promice-iv
+name: promice-iv-tutorials
 channels:
   - conda-forge
 dependencies:
+  - beautifulsoup4
   - bottleneck
   - cartopy
   - dask
-  - geopandas
   - IPython
   - matplotlib
   - netCDF4
   - numpy
-  - pip
-  - python>=3.11
+  - python>=3.14
   - requests
   - scipy
-  - xarray
-  - pip:
-      - beautifulsoup4
-      - siphon
+  - siphon
+  - xarray>=2026.2.0
