@@ -1,5 +1,7 @@
 # Python tutorials for using the PROMICE Sentinel-1 ice velocity dataset
 
+[![](<https://img.shields.io/badge/Dataverse DOI-10.22008/FK2/WAH3CZ-blue>)](https://doi.org/10.22008/FK2/WAH3CZ)
+
 Jupyter Notebook tutorials can be found here to provide an introduction to fetching and handling the 
 PROMICE Sentinel-1 ice velocity (PROMICE IV) dataset.
 
