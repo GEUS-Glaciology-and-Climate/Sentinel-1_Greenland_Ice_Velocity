@@ -32,7 +32,7 @@ jobs:
       - id: getrelease
         uses: pozetroninc/github-action-get-latest-release@master
         with:
-          repository: GEUS-Glaciology-and-Climate/pypromice
+          repository: GEUS-Glaciology-and-Climate/Sentinel-1_Greenland_Ice_Velocity
           
       - name: Send repo to Dataverse
         run: |
@@ -40,7 +40,7 @@ jobs:
           python3 $GITHUB_WORKSPACE/main/.github/workflows/uploader.py \
           --token "${{secrets.DATAVERSE_TOKEN}}" \
           --server https://dataverse.geus.dk \
-          --doi doi:10.XXXXX/XXX/XXXXX \
+          --doi doi:10.22008/FK2/WAH3CZ \
           --repo $GITHUB_REPOSITORY \
           --remove True \
           --publish True
