@@ -15,7 +15,6 @@ def parse_arguments():
     parser.add_argument("-s","--server", help="Dataverse server.")
     parser.add_argument("-d", "--doi", help="Dataset DOI.")
     parser.add_argument("-r", "--repo", help="GitHub repository.")
-    parser.add_argument("-e", "--title", help="Amended title of Dataset.")
 
     # Optional arguments
     parser.add_argument("-i", "--dir", help="Uploads only a specific dir.")
@@ -110,11 +109,6 @@ if __name__ == '__main__':
     # Extract and modify the citation block
     full_metadata = dataset.json()["data"]["latestVersion"]["metadataBlocks"]
     citation_block = full_metadata["citation"]
-
-    # Update the title field
-    for field in citation_block["fields"]:
-        if field["typeName"] == "title":
-            field["value"] = args.title
 
     # Construct full metadata payload
     updated_metadata = {
