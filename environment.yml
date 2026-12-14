@@ -9,7 +9,7 @@ dependencies:
   - matplotlib
   - netCDF4
   - numpy
-  - python==3.13
+  - python=3.14
   - requests
   - scipy
   - siphon
