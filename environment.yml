@@ -4,14 +4,13 @@ channels:
 dependencies:
   - beautifulsoup4
   - bottleneck
-  - cartopy
   - dask
   - IPython
   - matplotlib
   - netCDF4
   - numpy
-  - python>=3.14
+  - python==3.14
   - requests
   - scipy
   - siphon
-  - xarray>=2026.2.0
+  - xarray
