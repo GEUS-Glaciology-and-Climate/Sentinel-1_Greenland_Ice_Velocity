@@ -1,5 +1,7 @@
 # Python tutorials for using the PROMICE Sentinel-1 ice velocity dataset
 
+[![](<https://img.shields.io/badge/Dataverse DOI-10.22008/FK2/WAH3CZ-blue>)](https://doi.org/10.22008/FK2/WAH3CZ)
+
 Jupyter Notebook tutorials can be found here to provide an introduction to fetching and handling the 
 PROMICE Sentinel-1 ice velocity (PROMICE IV) dataset.
 
@@ -13,10 +15,16 @@ file like so:
 conda env create -f environment.yml
 ```
 
+And then activated: 
+
+```bash
+conda activate promice-iv
+```
+
 ## Tutorial contents
 Each tutorial contains several essential routines when fetching and handling the PROMICE IV dataset. 
 [xarray](https://xarray.dev/) is the main Python package used to do this. We have chosen different 
-locations to showcase these routines - Sermeq Kujalleq, Narsap Sermia, Helheim Glacier and Hagen Bræ.
+locations to showcase these routines - Sermeq Kujalleq, Narsap Sermia, Helheim Glacier, Hagen Bræ, and Saqqap Sermia and Kangaasarsuup Sermia.
 
 The main thing that differentiates the tutorials is that they each contain different approaches to 
 downloading the PROMICE IV dataset. The Sermeq Kujalleq and Narsap Sermia tutorials walk through 
